@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Sản phẩm Web3D</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Grid Container chính -->
+    <div class="main-grid">
+        
+        <!-- HEADER với Flexbox Menu -->
+        <header class="header bg-gradient-to-r from-blue-600 to-purple-600">
+            <nav class="nav-flex">
+                <div class="logo text-white text-2xl font-bold">
+                    Web3D Studio
+                </div>
+                <ul class="menu-flex">
+                    <li><a href="#home" class="text-white hover:text-yellow-300 transition-colors">Trang chủ</a></li>
+                    <li><a href="#features" class="text-white hover:text-yellow-300 transition-colors">Tính năng</a></li>
+                    <li><a href="#pricing" class="text-white hover:text-yellow-300 transition-colors">Giá cả</a></li>
+                    <li><a href="#contact" class="text-white hover:text-yellow-300 transition-colors">Liên hệ</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </header>
+
+        <!-- CONTENT với nhiều sections -->
+        <main class="content">
+            
+            <!-- Hero Section -->
+            <section id="home" class="hero-section bg-gradient-to-br from-purple-50 to-blue-50">
+                <div class="hero-content-flex">
+                    <div class="hero-text">
+                        <h1 class="text-5xl font-bold text-gray-800 mb-4">
+                            Chào mừng đến với <span class="text-blue-600">Web3D Studio</span>
+                        </h1>
+                        <p class="text-xl text-gray-600 mb-8">
+                            Giải pháp 3D hiện đại cho doanh nghiệp của bạn. 
+                            Tạo trải nghiệm tuyệt vời cho khách hàng!
+                        </p>
+                        <div class="button-flex">
+                            <button class="btn-primary bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all">
+                                Bắt đầu ngay
+                            </button>
+                            <button class="btn-secondary border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white font-bold py-3 px-8 rounded-full transition-all">
+                                Xem demo
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="image-placeholder bg-gradient-to-br from-blue-400 to-purple-500 rounded-2xl shadow-2xl flex items-center justify-center">
+                            <span class="text-white text-6xl">🎨</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section với Grid -->
+            <section id="features" class="features-section bg-white">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+                    Tính năng nổi bật
+                </h2>
+                <div class="features-grid">
+                    <div class="feature-card bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl shadow-lg hover:shadow-2xl transition-shadow p-8">
+                        <div class="feature-icon bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4 mx-auto">
+                            🚀
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Hiệu suất cao</h3>
+                        <p class="text-gray-600 text-center">
+                            Tối ưu hóa tốc độ tải và render 3D mượt mà trên mọi thiết bị
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl shadow-lg hover:shadow-2xl transition-shadow p-8">
+                        <div class="feature-icon bg-purple-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4 mx-auto">
+                            💡
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Dễ sử dụng</h3>
+                        <p class="text-gray-600 text-center">
+                            Giao diện trực quan, không cần kiến thức lập trình phức tạp
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card bg-gradient-to-br from-green-50 to-green-100 rounded-xl shadow-lg hover:shadow-2xl transition-shadow p-8">
+                        <div class="feature-icon bg-green-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4 mx-auto">
+                            🎯
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Responsive</h3>
+                        <p class="text-gray-600 text-center">
+                            Tự động điều chỉnh hiển thị phù hợp với mọi kích thước màn hình
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl shadow-lg hover:shadow-2xl transition-shadow p-8">
+                        <div class="feature-icon bg-orange-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4 mx-auto">
+                            🔒
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Bảo mật</h3>
+                        <p class="text-gray-600 text-center">
+                            Đảm bảo an toàn dữ liệu với các tiêu chuẩn bảo mật cao nhất
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card bg-gradient-to-br from-pink-50 to-pink-100 rounded-xl shadow-lg hover:shadow-2xl transition-shadow p-8">
+                        <div class="feature-icon bg-pink-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4 mx-auto">
+                            🌐
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Đa nền tảng</h3>
+                        <p class="text-gray-600 text-center">
+                            Hoạt động mượt mà trên tất cả các trình duyệt và thiết bị
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-xl shadow-lg hover:shadow-2xl transition-shadow p-8">
+                        <div class="feature-icon bg-yellow-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4 mx-auto">
+                            ⚡
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 text-center">Cập nhật liên tục</h3>
+                        <p class="text-gray-600 text-center">
+                            Luôn được cải tiến với các tính năng mới nhất
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pricing Section -->
+            <section id="pricing" class="pricing-section bg-gradient-to-br from-gray-50 to-gray-100">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+                    Bảng giá linh hoạt
+                </h2>
+                <div class="pricing-grid">
+                    <div class="pricing-card bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Cơ bản</h3>
+                        <div class="price text-center mb-6">
+                            <span class="text-5xl font-bold text-blue-600">$29</span>
+                            <span class="text-gray-600">/tháng</span>
+                        </div>
+                        <ul class="features-list mb-8">
+                            <li class="text-gray-700 mb-3">✓ 10 dự án</li>
+                            <li class="text-gray-700 mb-3">✓ 5GB lưu trữ</li>
+                            <li class="text-gray-700 mb-3">✓ Hỗ trợ email</li>
+                            <li class="text-gray-700 mb-3">✓ Cập nhật cơ bản</li>
+                        </ul>
+                        <button class="btn-pricing w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-full transition-colors">
+                            Chọn gói
+                        </button>
+                    </div>
+                    
+                    <div class="pricing-card bg-gradient-to-br from-blue-600 to-purple-600 rounded-xl shadow-2xl transform scale-105 hover:scale-110 transition-all p-8 relative">
+                        <div class="absolute top-0 right-0 bg-yellow-400 text-gray-800 font-bold px-4 py-1 rounded-bl-xl rounded-tr-xl">
+                            Phổ biến
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4 text-center">Chuyên nghiệp</h3>
+                        <div class="price text-center mb-6">
+                            <span class="text-5xl font-bold text-white">$79</span>
+                            <span class="text-blue-100">/tháng</span>
+                        </div>
+                        <ul class="features-list mb-8">
+                            <li class="text-white mb-3">✓ Không giới hạn dự án</li>
+                            <li class="text-white mb-3">✓ 50GB lưu trữ</li>
+                            <li class="text-white mb-3">✓ Hỗ trợ 24/7</li>
+                            <li class="text-white mb-3">✓ Tất cả tính năng</li>
+                        </ul>
+                        <button class="btn-pricing w-full bg-white hover:bg-gray-100 text-blue-600 font-bold py-3 rounded-full transition-colors">
+                            Chọn gói
+                        </button>
+                    </div>
+                    
+                    <div class="pricing-card bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Doanh nghiệp</h3>
+                        <div class="price text-center mb-6">
+                            <span class="text-5xl font-bold text-blue-600">$199</span>
+                            <span class="text-gray-600">/tháng</span>
+                        </div>
+                        <ul class="features-list mb-8">
+                            <li class="text-gray-700 mb-3">✓ Không giới hạn</li>
+                            <li class="text-gray-700 mb-3">✓ 500GB lưu trữ</li>
+                            <li class="text-gray-700 mb-3">✓ Hỗ trợ ưu tiên</li>
+                            <li class="text-gray-700 mb-3">✓ Tùy chỉnh riêng</li>
+                        </ul>
+                        <button class="btn-pricing w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-full transition-colors">
+                            Liên hệ
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="contact-section bg-white">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+                    Liên hệ với chúng tôi
+                </h2>
+                <div class="contact-flex">
+                    <form class="contact-form bg-gradient-to-br from-blue-50 to-purple-50 rounded-xl shadow-lg p-8">
+                        <div class="form-group mb-6">
+                            <label class="block text-gray-700 font-bold mb-2">Họ và tên</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:outline-none transition-colors" placeholder="Nguyễn Văn A">
+                        </div>
+                        <div class="form-group mb-6">
+                            <label class="block text-gray-700 font-bold mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:outline-none transition-colors" placeholder="email@example.com">
+                        </div>
+                        <div class="form-group mb-6">
+                            <label class="block text-gray-700 font-bold mb-2">Tin nhắn</label>
+                            <textarea class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:outline-none transition-colors" rows="5" placeholder="Nội dung tin nhắn..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold py-3 rounded-full transition-all transform hover:scale-105">
+                            Gửi tin nhắn
+                        </button>
+                    </form>
+                    <div class="contact-info">
+                        <div class="info-card bg-gradient-to-br from-blue-600 to-purple-600 text-white rounded-xl shadow-lg p-8 mb-6">
+                            <h3 class="text-2xl font-bold mb-4">📍 Địa chỉ</h3>
+                            <p>123 Đường ABC, Quận 1, TP.HCM</p>
+                        </div>
+                        <div class="info-card bg-gradient-to-br from-purple-600 to-pink-600 text-white rounded-xl shadow-lg p-8 mb-6">
+                            <h3 class="text-2xl font-bold mb-4">📧 Email</h3>
+                            <p>contact@web3dstudio.com</p>
+                        </div>
+                        <div class="info-card bg-gradient-to-br from-green-600 to-blue-600 text-white rounded-xl shadow-lg p-8">
+                            <h3 class="text-2xl font-bold mb-4">📞 Điện thoại</h3>
+                            <p>+84 123 456 789</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer bg-gradient-to-r from-gray-800 to-gray-900 text-white">
+            <div class="footer-content">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4 class="text-xl font-bold mb-4">Web3D Studio</h4>
+                        <p class="text-gray-400">
+                            Giải pháp 3D hàng đầu cho doanh nghiệp hiện đại
+                        </p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="text-xl font-bold mb-4">Liên kết</h4>
+                        <ul class="text-gray-400">
+                            <li class="mb-2"><a href="#" class="hover:text-white transition-colors">Về chúng tôi</a></li>
+                            <li class="mb-2"><a href="#" class="hover:text-white transition-colors">Dịch vụ</a></li>
+                            <li class="mb-2"><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="text-xl font-bold mb-4">Hỗ trợ</h4>
+                        <ul class="text-gray-400">
+                            <li class="mb-2"><a href="#" class="hover:text-white transition-colors">Tài liệu</a></li>
+                            <li class="mb-2"><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                            <li class="mb-2"><a href="#" class="hover:text-white transition-colors">Liên hệ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="text-xl font-bold mb-4">Theo dõi</h4>
+                        <div class="social-flex">
+                            <a href="#" class="social-icon bg-blue-600 hover:bg-blue-700">f</a>
+                            <a href="#" class="social-icon bg-blue-400 hover:bg-blue-500">t</a>
+                            <a href="#" class="social-icon bg-pink-600 hover:bg-pink-700">i</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom text-center text-gray-400 mt-8 pt-8 border-t border-gray-700">
+                    <p>&copy; 2026 Web3D Studio. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

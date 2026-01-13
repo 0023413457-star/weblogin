@@ -1,0 +1,384 @@
+/* Reset và thiết lập cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* ============================================
+   GRID LAYOUT CHÍNH - Chia bố cục lớn
+   ============================================ */
+.main-grid {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    grid-template-areas: 
+        "header"
+        "content"
+        "footer";
+}
+
+.header {
+    grid-area: header;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.content {
+    grid-area: content;
+}
+
+.footer {
+    grid-area: footer;
+}
+
+/* ============================================
+   FLEXBOX cho Menu Navigation
+   ============================================ */
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.menu-flex {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.menu-flex a {
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Hamburger menu cho mobile */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+/* ============================================
+   Hero Section với Flexbox
+   ============================================ */
+.hero-section {
+    padding: 5rem 5%;
+    min-height: 600px;
+}
+
+.hero-content-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 400px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* Flexbox cho buttons */
+.button-flex {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* ============================================
+   Features Section với Grid
+   ============================================ */
+.features-section {
+    padding: 5rem 5%;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+/* ============================================
+   Pricing Section với Grid
+   ============================================ */
+.pricing-section {
+    padding: 5rem 5%;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+/* ============================================
+   Contact Section với Flexbox
+   ============================================ */
+.contact-section {
+    padding: 5rem 5%;
+}
+
+.contact-flex {
+    display: flex;
+    gap: 3rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.contact-form {
+    flex: 2;
+}
+
+.contact-info {
+    flex: 1;
+}
+
+/* ============================================
+   Footer với Grid
+   ============================================ */
+.footer {
+    padding: 3rem 5%;
+}
+
+.footer-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.social-flex {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* ============================================
+   MEDIA QUERIES - Responsive Design
+   ============================================ */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .hero-content-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .button-flex {
+        justify-content: center;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Menu hamburger cho mobile */
+    .hamburger {
+        display: flex;
+    }
+    
+    .menu-flex {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        flex-direction: column;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        width: 100%;
+        padding: 2rem;
+        gap: 1rem;
+        transition: left 0.3s ease;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    }
+    
+    .menu-flex.active {
+        left: 0;
+    }
+    
+    /* Grid chuyển sang 1 cột */
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Hero section stack vertically */
+    .hero-section {
+        padding: 3rem 5%;
+    }
+    
+    .hero-text h1 {
+        font-size: 2rem !important;
+    }
+    
+    .hero-text p {
+        font-size: 1rem !important;
+    }
+    
+    .image-placeholder {
+        height: 250px;
+    }
+    
+    /* Contact flex chuyển sang column */
+    .contact-flex {
+        flex-direction: column;
+    }
+    
+    /* Buttons stack vertically */
+    .button-flex {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .button-flex button {
+        width: 100%;
+    }
+    
+    /* Adjust padding cho mobile */
+    .nav-flex {
+        padding: 1rem 3%;
+    }
+    
+    section {
+        padding: 3rem 3% !important;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.2rem !important;
+    }
+    
+    .hero-text h1 {
+        font-size: 1.5rem !important;
+    }
+    
+    h2 {
+        font-size: 1.8rem !important;
+    }
+    
+    .pricing-card {
+        transform: scale(1) !important;
+    }
+    
+    .feature-card,
+    .pricing-card,
+    .info-card {
+        padding: 1.5rem !important;
+    }
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Animation cho các elements khi load */
+.feature-card,
+.pricing-card {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hover effects */
+a, button {
+    cursor: pointer;
+}
+
+/* Focus styles cho accessibility */
+input:focus,
+textarea:focus,
+button:focus {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
